@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GIT417 Final Project</title>
+    <meta name="author" content="Maddy Flitton">
+    <meta name="description" content="GIT417 Final Project, description">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- JAVA SCRIPT -->
+    <script src="scripts.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <h1 class="hidden">Trixie News</h1>
+        <img src="images/TrixieNews_Logo.png" alt="Pink words saying 'Trixie News'" width="150">
+        <nav>
+            <ul>
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#products">PRODUCTS</a></li>
+                <li><a href="#giveaway-game">GIVEAWAY</a></li>
+                <li><a href="#contact-form">CONTACT</a></li>
+            </ul>
+        </nav>
+        <div id="themeToggle">
+            <button id="darkToggle" class=""><img src="images/Dark-Icon.png" alt="White moon shape icon to display a switch for dark mode."></button>
+            <button id="lightToggle" class="hidden"><img src="images/Light-Icon.png" alt="Dark pink sun icon to display a switch for light mode."></button>
+        </div>
+    </header>
+    <main>
+        <div class="wrapper">
+            <img src="images/Trixie_Hero.png" alt="Trixie Mattel's iconic eye-makeup with bold, black and white eyeliner." class="hero-image">
+        </div>
+        <div id="home">
+            <div id="about">
+                <section>
+                    <h2>About Trixie</h2>
+                    <p>Trixie Mattel is an American drag queen, entertainer, comedian, singer, and business owner who became widely recognized after competing on the seventh season of RuPaul’s Drag Race in 2015. After being eliminated and returning to the competition, she went on to win the third season of RuPaul’s Drag Race All Stars in 2018. Trixie has also built a large following through her YouTube channel, where she produces comedy, beauty, makeup, and entertainment content, often collaborating with other entertainers.</p>
+                    <p>Trixie Mattel is known for her exaggerated, doll-like drag aesthetic, drawing inspiration from Barbie, vintage country performers, and 1960s fashion. Her signature appearance features oversized blonde wigs, dramatic pink eyeshadow, heavily contoured cheeks, and bright pink lips. Her drag combines camp, comedy, and exaggerated femininity to create a recognizable cartoon-like appearance. Outside of performing, Trixie founded Trixie Cosmetics in 2019, a makeup company that sells colorful cosmetics and beauty products featuring her signature pink aesthetic.</p>
+                </section>
+                <a href="https://trixiecosmetics.com/?srsltid=AYCX9vISJpowYdUOMtW7A-WiX4NhKqYZDgMRA_l8TcJ3abij7qZuXtPC"><img src="images/TrixieCosmeticsLogo.png" alt="Trixie Cosmetics Logo"></a>
+            </div>
+            <div id="currentE">
+                <a href="https://www.youtube.com/channel/UC0biFgrMdkv1hFAFLVePODQ"><img src="images/Youtube_logo.png" alt="Red rounded-corner rectangle box with a white triangle in the center."></a>
+                <section>
+                    <h2>Current Trixie Events</h2>
+                    <p>As of November 2026, Trixie Mattel has been busy expanding her music, makeup, and entertainment projects. She recently released her first Halloween EP, Til Death Do Us Part, along with a YouTube Halloween special inspired by classic horror films. Trixie Cosmetics also launched a new Broadway-inspired makeup collection in collaboration with fellow drag queen Jinkx Monsoon, featuring eyeshadows, lip products, and accessories. On YouTube, she continues producing makeup and comedy content, while reuniting with Katya for new episodes of their podcast, The Bald and the Beautiful, and Netflix's I Like to Watch. She has also been making appearances at music festivals through her DJ performances and continuing live podcast tours with Katya.</p>
+                </section>
+            </div>
+        </div>
+
+        <section id="products">
+            <h3>PRODUCTS</h3>
+            <div id="buttons">
+                <button id="fromTrixieButton" class="selected">FROM: TRIXIE</button>
+                <button id="horseGirlButton" class="unselected">HORSE GIRL</button>
+                <button id="jinkxTrixieButton" class="unselected">JINKX X TRIXIE</button>
+                <button id="lovebirdsButton"  class="unselected">LOVEBIRDS</button>
+                <button id="queenPinButton" class="unselected">QUEEN PIN</button>
+                <button id="trixieAirButton" class="unselected">TRIXIE AIR</button>
+            </div>
+
+            <section id="fromTrixie" class="focus">
+                <img src="Images/FromTrixie-Palette.jpeg" alt="From: Trixie, Trixie Cosmetics Palette with 9 eye shadows.">
+
+                <div>
+                    <h4>From: Trixie Palette</h4>
+                    <span class="price">$30</span>
+                    <p>9-Pan Shadow Palette</p>
+                </div>
+            </section>
+
+            <section id="horseGirl" class="focus hidden">
+                <img src="images/HorseGirl-Palette.jpeg" alt="Horse Girl Trixie Cosmetics Palette with 12 eye shadows.">
+                <div>
+                    <h4>Horse Girl Palette</h4>
+                    <span class="price">$48</span>
+                    <p>12-Pan Palette</p>
+                </div>
+            </section>
+
+            <section id="jinkxTrixie" class="focus hidden">
+                <img src="images/JinkxMonsoon_Palette.jpg" alt="Jinkx Monsoon x Trixie Mattel 12 eye shadow palette, from Trixie Cosmetics." >
+                <div>
+                    <h4>Jinkx Monsoon X Trixie Palette</h4>
+                    <span class="price">$45</span>
+                    <p>12-Pan Palette</p>
+                </div>
+            </section>
+
+            <section id="lovebirds" class="focus hidden">
+                <img src="images/Lovebirds-Palette.jpeg" alt="Lovebirds palette, from Trixie Cosmetics. Includes 12 pans of eye shadow." >
+                <div>
+                    <h4>Loverbirds Palette</h4>
+                    <span class="price">$42</span>
+                    <p>12-Pan Palette</p>
+                </div>
+            </section>
+
+            <section id="queenPin" class="focus hidden">
+                <img src="images/QueenPin-Palette.jpeg" alt="Queen Pin palette from Trixie Cosmetics, including 12 pans of eye shadow." >
+                <div>
+                    <h4>Queen Pin Palette</h4>
+                    <span class="price">$40</span>
+                    <p>12-Pan Palette</p>
+                </div>
+            </section>
+
+            <section id="trixieAir" class="focus hidden">
+                <img src="images/TrixieAir-Palette.jpeg" alt="Trixie Air palette, from Trixie Cosmetics. Includes 12 pans of eye shadow.">
+                <div>
+                    <h4>Trixie Air Palette</h4>
+                    <span class="price">$36</span>
+                    <p>12-Pan Palette</p>
+                </div>
+            </section>
+        </section>
+
+        <section id="giveaway-game">
+            <h3>GIVEAWAY GAME</h3>
+            <div>
+                <p>Trixie is always releasing new cosmetics. Guess the number correctly, and you win free access to the monthly Trixie News newsletter!</p>
+                <p>Please enter a number 1-10. We will generate a random number, from 1 through 10. If your number matches, you win!</p>
+            </div>
+            <section id="userGuess">
+                <h4>Enter a Number Between 1 and 10:</h4>
+                <input type="number" id="userNum" min="1" max="10">
+                <button type="button" id="compareBtn">REVEAL RESULT</button>
+            </section>
+            <p id="guessError" class=""></p>
+            <section id="lose" class="hidden"> 
+                <!-- Do '_____.textContent += variable' in JS to ADD ONTO what's in the paragraph -->
+                <h5>Sorry, try again!</h5>
+                <p id="loserNumber"></p>
+                <p id="loserRandomNumber"></p>
+            </section>
+
+            <section id="win" class="hidden"> 
+                <!-- Do '_____.textContent += variable' in JS to ADD ONTO what's in the paragraph -->
+                <h5>You win!</h5>
+                <p id="winnerNumber"></p>
+                <p id="winnerRandomNumber"></p>
+            </section>
+        </section>
+
+        <section id="contact-form">
+            <h3>CONTACT FORM</h3>
+            <img src="images/FullBodyTrixie.png" alt="Trixie Mattel in a pink, bedazzled body suit while posing with one hip on her side and the other on her face.">
+            <form>
+
+                <div>
+                    <p id="nameError" class="hiddenError"></p>
+                    <label for="fullName">Full Name: <span class="required">*</span></label>
+                    <input type="text" name="fullName" id="fullName">
+                </div>
+                <div>
+                    <p id="phoneError" class="hiddenError"></p>
+                    <label for="phoneNumber">Phone Number: <span id="phoneRequired" class="required">*</span></label>
+                    <input type="tel" name="phoneNumber" id="phoneNumber">
+                </div>
+                <div>
+                    <p id="emailError" class="hiddenError"></p>
+                    <label for="emailAddress">Email Address: <span id="emailRequired" class="required hidden">*</span></label>
+                    <input type="email" name="emailAddress" id="emailAddress">
+                </div>
+
+                <fieldset>
+                    <legend>Contact Preference</legend>
+                    
+                    <input type="radio" id="phonePref" name="preference" value="phone" checked>
+                    <label for="phonePref">Phone</label>
+
+                    <input type="radio" id="emailPref" name="preference" value="email">
+                    <label for="emailPref">Email</label>
+                </fieldset>
+
+                <div>
+                    <p id="commentsError" class="hiddenError"></p>
+                    <label for="comments">Your Message: <span class="required">*</span></label>
+                    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Enter your questions/comments here..."></textarea>
+                </div>
+
+                <input type="submit" id="submitForm" value="SUBMIT">
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright &copy; 2026 - Trixie News</p>
+        <p>(For School Purposes Only.)</p>
+    </footer>
+</body>
+</html>
